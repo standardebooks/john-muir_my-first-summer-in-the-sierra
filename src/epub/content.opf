@@ -88,6 +88,7 @@
 		<meta property="role" refines="#cartographer" scheme="marc:relators">ctg</meta>
 		<dc:contributor id="transcriber-1">Jim Adcock</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Adcock, Jim</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">James Adcock</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">LUlib1234</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">LUlib1234</meta>
